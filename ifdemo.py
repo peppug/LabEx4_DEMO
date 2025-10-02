@@ -1,5 +1,9 @@
 #if demo
 
+
+
+
+
 subj1grade = int(input("Enter grade for subject 1: "))
 subj2grade = int(input("Enter grade for subject 2: "))
 subj3grade = int(input("Enter grade for subject 3: "))
